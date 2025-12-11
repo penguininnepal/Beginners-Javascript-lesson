@@ -1,0 +1,318 @@
+/*
+let X = 10;
+let Y = 20;
+
+if (X>5 && Y<25) {
+    console.log('A');
+  }  else {
+    console.log('B');
+    }
+*/
+
+/*
+let isAdmin ="true";
+let isLogedin ="false";
+
+if (isAdmin || isLogedin) {
+console.log('Access Granted');
+}else {
+    console.log('Access Denied');
+}
+
+*/
+
+/*
+let temp = 35;
+if (!(temp< 30)){
+    console.log('It is hot outside');
+}else {
+    console.log('It is cold outside');
+}
+    */
+
+/*
+let a = 0;
+if (a){
+    console.log('Truthy');
+}else {
+    console.log('Falsly');
+}
+
+*/
+
+/*
+let score = 78;
+
+let grade = score >= 90 ? "A" : score >= 75 ? "B" : score >= 60 ? "C": "Fail";
+console.log(grade);
+
+*/
+
+/*
+let points = 110;
+let Score = points> 100 ? "Gold": points >50 ? "Bronze" : "Silver";
+console.log(Score);
+*/
+
+/*
+let Loggedin = true;
+let hastokken = false;
+
+let access = Loggedin && hastokken ? "Allow" : "deny";
+console.log(access);
+*/
+
+// increment and Decrement
+/*
+let a = 5;
+a++;
+console.log(a);
+*/
+/*
+let b = 10;
+++b;
+console.log(b); // 11
+*/
+/*
+let X = 3;
+let Y = X++;
+console.log(X , Y); // 4 3
+*/
+/*
+let p = 5;
+let q = ++p;
+console.log(p , q); // 6 6
+*/
+/*
+let m=10;
+console.log(m--); // 10
+console.log(m); //9
+
+*/
+/*
+let n = 5;
+let result = n++ + ++n; // 5 + 7 =12
+console.log(result, );
+*/
+
+/*
+let like = 100;
+function likePost() {
+    return ++like;
+}
+console.log(likePost()); //101
+console.log(like); //101
+
+*/
+
+/*
+let count = 5;
+if (count-- ===5){
+console.log("Matched");
+}else {
+    console.log("Not Matched");
+}
+
+*/
+
+function getGrade(score){
+    if (score>=90 && score <=100){
+        return 'A';
+    } else if (score>=80 && score <=89){
+        return 'B';
+    } else if (score>=70 && score <=79){
+        return 'C';
+    } else if (score>=33 && score <=59){
+        return 'D';
+    } else if (score>=0 && score <=32){
+         return 'Fail';
+    } else{
+        return 'invalid score';
+    }
+}   
+
+console.log (getGrade (78));
+
+// early return
+function getGrade(score){
+    if (score>=90 && score <=100) return 'A';
+    if (score>=80 && score <=89) return 'B';
+    if (score>=70 && score <=79) return 'C';
+    if (score>=33 && score <=59) return 'D';
+    if (score>=0 && score <=32) return 'Fail';
+        return 'invalid score';
+    
+}   
+console.log (getGrade (85));
+
+
+// Rock Paper Scissors Game
+
+function rps(user, computer){
+    if (user === computer ) return "Tie";
+
+    // if (user === "rock" && computer === "paper") return "user Lose";
+    if (user === "rock"&& computer === "scissors") return "user win";
+
+    // if (user === "paper" && computer === "scissors") return "user Lose";
+    if (user === "paper" && computer === "rock") return "user win"; 
+
+    // if (user === "scissors" && computer === "rock") return "user Lose";
+    if (user === "scissors" && computer === "paper") return "user win";
+
+    return "computer win";
+}
+
+console.log(rps("rock", "scissors")); 
+
+
+// for loop
+// 1 - 100
+
+for ( let i = 1; i < 101; i++){
+    console.log(i);
+}
+
+/*
+start
+while(end){
+    //code
+    change
+}
+*/
+
+// count and stop at 33
+
+let i = 1;
+while(i<32){
+    console.log(i);
+    i++;
+}
+
+// do while 
+let i = 1;
+do{
+    console.log(i);
+    i++;
+}
+while(i <  20);
+
+
+
+/*
+for (i=1; i<=10; i++){
+    console.log(i);
+}
+    */
+/*
+
+let i= 10;
+while (i>=1){
+    console.log(i);
+    i--;
+}
+*/
+
+/*
+
+for (let i=1; i<=20; i++){
+    if (i%2===0){
+    console.log(i);
+}
+}
+*/
+
+/*
+let i = 1;
+while (i<=15){
+    if (i%2===1){ // if (i%2!==0)
+    console.log(i);
+    }
+    i++;
+}
+    */
+/*
+for (let i=1; i<=10; i++){
+
+console.log(`5 * ${i} = ${5*i}`);
+}
+*/
+
+/*
+
+// sum of numbers from 1 to 100
+let n = 0;
+for (let i=1; i<=100; i++){
+   console.log(n = n+i)
+}
+
+console.log(`Sum of numbers from 1 to 100 is ${n}`);
+
+*/
+
+/*
+for (let i=1; i<=50; i++){
+   if( i % 3 === 0 )
+    console.log(i);
+}
+   */
+
+/*
+let val = prompt("Enter a number : ");
+for (let i=1; i<=val; i++){
+    if ( i%2=== 0) {
+        console.log(`${i} is even ` );
+    }
+    else { 
+        console.log (`${i} is odd`);
+    }
+}
+
+
+*/
+
+/*
+
+for (let i = 1; i<=100; i++){
+
+    if (i % 3 ===0 && i %5 === 0)
+{
+    console.log(i);
+}
+
+}
+
+*/
+/*
+
+for (let i = 1; i<=100; i++){
+    console.log(i); 
+    if (i % 7 === 0){
+    break;
+    }
+     
+    
+} 
+    */
+/*
+
+for (let i= 1; i<=20; i++){
+    if (i % 3 ===0 ){
+        continue;
+    }
+    console.log(i);
+}
+    */
+
+/*
+let count =0;
+for (let i= 1; i<=100; i++){
+
+    if ( i % 2 !==0){
+        count ++;
+          console.log(i);
+    }
+  if (count === 5) break;
+  
+}
+*/
